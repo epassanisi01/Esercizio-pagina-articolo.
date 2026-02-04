@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,700&family=Lora:wght@400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(180deg, #2F3324 0%, #1a1c14 45%, #000000 100%);
+    background-attachment: fixed;
+    color: #C0C0B0; 
+    font-family: 'Lora', serif;
+    line-height: 1.8;
+    overflow-x: hidden;
+    padding-bottom: 100px;
+}
+header {
+    padding: 30px 50px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: #fff;
+    text-decoration: none;
+}
+
+nav ul { list-style: none; }
+nav a { text-decoration: none; color: inherit; }
+
+.articolo {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    position: relative;
+    z-index: 2;
+}
+
+article {
+    max-width: 600px; 
+    margin-bottom: 80px;
+}
+
+
+article:nth-child(1), article:nth-child(2) {
+    margin-left: auto; 
+}
+
+article:nth-child(4), article:nth-child(5) {
+    margin-right: auto; 
+}
+
+
+h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-style: italic;
+    color: #e0e0d0;
+    margin-bottom: 25px;
+    line-height: 1.2;
+}
+
+p {
+    margin-bottom: 20px;
+    text-align: justify;
+    font-size: 1.05rem;
+    opacity: 0.9;
+}
+
+
+.leaf-top {
+    position: absolute;
+    top: 0;
+    left: -50px;
+    width: 35vw;
+    max-width: 450px;
+    z-index: 1;
+    pointer-events: none;
+    opacity: 0.8;
+}
+
+.leaf-bottom {
+    position: fixed; 
+    bottom: 0;
+    right: -20px;
+    width: 40vw;
+    max-width: 500px;
+    z-index: 1;
+    pointer-events: none;
+}
+
+
+footer {
+    padding: 40px 50px;
+    text-align: right;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+footer ul {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    list-style: none;
+}
+
+footer a {
+    font-size: 0.9rem;
+    opacity: 0.6;
+    transition: 0.3s;
+}
+
+footer a:hover { opacity: 1; color: #fff; }
+
+
+@media (max-width: 768px) {
+    article { margin-left: 0 !important; margin-right: 0 !important; width: 100%; }
+    .leaf-top, .leaf-bottom { opacity: 0.3; width: 60vw; }
+}
